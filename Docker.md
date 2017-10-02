@@ -1,2 +1,3 @@
-docker run
-docker build -t <name> .
+### Commands 
+      docker run
+      docker build -t <name> .
